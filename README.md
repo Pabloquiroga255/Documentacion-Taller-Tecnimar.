@@ -40,7 +40,7 @@ Video pitch personal (perfil profesional ADSO). Haz clic en la imagen para verlo
 
 [![Ver el pitch en YouTube](https://img.youtube.com/vi/sxTrgt4SDrs/hqdefault.jpg)](https://youtube.com/shorts/sxTrgt4SDrs)
 
-▶️ **[Ver el pitch en YouTube](https://youtube.com/shorts/sxTrgt4SDrs)** · 📁 [Descargar pitch_personal.mp4](pitch/pitch_personal.mp4)
+▶️ **[Ver el pitch en YouTube](https://youtube.com/shorts/sxTrgt4SDrs)**
 
 ---
 
@@ -75,7 +75,5 @@ Video pitch personal (perfil profesional ADSO). Haz clic en la imagen para verlo
 │   └── diagrama_recepcionista.png
 ├── documento/
 │   └── proyecto_tecnimar_actualizado.docx
-├── pitch/
-│   └── pitch_personal.mp4
 └── README.md
 ```
