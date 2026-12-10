@@ -15,21 +15,65 @@ Repositorio central de documentación técnica, modelado de procesos, diseño de
 
 ---
 
+## 🔗 Documentos del Proyecto
+
+### 📄 Documento
+| Archivo | Descripción |
+|---|---|
+| [proyecto_tecnimar_actualizado.docx](documento/proyecto_tecnimar_actualizado.docx) | Documento consolidado del proyecto (planteamiento, marcos, requerimientos y diseño) |
+
+### 📊 Diagramas
+| Diagrama | Imagen | Editable (Draw.io) |
+|---|---|---|
+| Diagrama 0 — Flujo general del sistema | [diagrama_0.png](diagramas/diagrama_0.png) | [Diagrama_0.drawio](diagramas/Diagrama_0.drawio) |
+| Flujo del Recepcionista / Atención al cliente | [diagrama_recepcionista.png](diagramas/diagrama_recepcionista.png) | [diagrama_recepcionista.drawio](diagramas/diagrama_recepcionista.drawio) |
+| Flujo del Módulo de Inventario | [diagrama_inventario.png](diagramas/diagrama_inventario.png) | [Diagrama_Inventario.drawio](diagramas/Diagrama_Inventario.drawio) |
+
+### 🗄️ Base de Datos
+| Archivo | Descripción |
+|---|---|
+| [Tecnimar.png](base%20de%20datos/Tecnimar.png) | Modelo Entidad-Relación (MER) |
+| [taller_tecnimar.sql](base%20de%20datos/taller_tecnimar.sql) | Script SQL de la base de datos relacional |
+
+### 🎥 Pitch
+| Archivo | Descripción |
+|---|---|
+| [pitch_personal.mp4](pitch/pitch_personal.mp4) | Video pitch personal (perfil profesional ADSO) |
+
+---
+
+## 🖼️ Vista Previa de los Diagramas
+
+### Diagrama 0 — Flujo general
+![Diagrama 0](diagramas/diagrama_0.png)
+
+### Flujo del Recepcionista
+![Diagrama Recepcionista](diagramas/diagrama_recepcionista.png)
+
+### Flujo del Inventario
+![Diagrama Inventario](diagramas/diagrama_inventario.png)
+
+### Modelo Entidad-Relación
+![MER Tecnimar](base%20de%20datos/Tecnimar.png)
+
+---
+
 ## 📂 Estructura del Repositorio
 
 ```text
-├── documento/
-│   └── proyecto_tecnimar.docx          # Documento consolidado del proyecto (planteamiento, marcos, requerimientos y diseño)
+├── base de datos/
+│   ├── Tecnimar.png
+│   └── taller_tecnimar.sql
 ├── diagramas/
-│   ├── diagrama_0.png                  # Diagrama 0: Flujo general del sistema
-│   ├── diagrama_0.drawio               # Archivo editable Draw.io del Diagrama 0
-│   ├── diagrama_recepcionista.png      # Diagrama de flujo: Rol Recepcionista / Atención al cliente
-│   ├── diagrama_recepcionista.drawio   # Archivo editable Draw.io del flujo de Recepcionista
-│   ├── diagrama_inventario.jpg         # Diagrama de flujo: Módulo de Inventario de repuestos
-│   └── diagrama_inventario.drawio      # Archivo editable Draw.io del flujo de Inventario
-├── base_de_datos/
-│   ├── Tecnimar.jpg                    # Modelo Entidad-Relación (MER) en SQL Designer
-│   └── taller_tecnimar.sql             # Script DDL/DML físico de la base de datos relacional
+│   ├── Diagrama_0.drawio
+│   ├── Diagrama_Inventario.drawio
+│   ├── diagrama_0.png
+│   ├── diagrama_inventario.png
+│   ├── diagrama_recepcionista.drawio
+│   └── diagrama_recepcionista.png
+├── documento/
+│   └── proyecto_tecnimar_actualizado.docx
 ├── pitch/
-│   └── pitch_personal.mp4              # Video pitch personal (perfil profesional ADSO)
+│   └── pitch_personal.mp4
 └── README.md
+```
