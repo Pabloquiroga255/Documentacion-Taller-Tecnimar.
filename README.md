@@ -1,6 +1,6 @@
 # Proyecto Formativo — Sistema de Gestión de Reparaciones para Taller Tecnimar
 
-Repositorio central de documentación técnica, modelado de procesos, diseño de base de datos relacional y material de presentación del sistema de información **Taller Tecnimar**, desarrollado como proyecto formativo en el programa **Tecnólogo en Análisis y Desarrollo de Software (ADSO)** del **SENA — Girardot, Cundinamarca**.
+Repositorio central de documentación técnica, modelado de procesos, diseño de base de datos relacional y video pitch personal del proyecto formativo **Taller Tecnimar**, desarrollado en el programa **Tecnólogo en Análisis y Desarrollo de Software (ADSO)** del **SENA — Girardot, Cundinamarca**.
 
 ---
 
@@ -31,5 +31,5 @@ Repositorio central de documentación técnica, modelado de procesos, diseño de
 │   ├── Tecnimar.jpg                    # Modelo Entidad-Relación (MER) en SQL Designer
 │   └── taller_tecnimar.sql             # Script DDL/DML físico de la base de datos relacional
 ├── pitch/
-│   └── pitch_tecnimar.mp4              # Video pitch / presentación ejecutiva del proyecto
+│   └── pitch_personal.mp4              # Video pitch personal (perfil profesional ADSO)
 └── README.md
