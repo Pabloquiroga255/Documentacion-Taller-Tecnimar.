@@ -1,0 +1,123 @@
+<mxfile host="Electron">
+  <diagram name="Recepcionista" id="pzBmUnvNGARDif-rgC7V">
+    <mxGraphModel dx="1784" dy="1159" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#12304A;" value="TECNIMAR — Rol: Recepcionista / Atención al cliente" vertex="1">
+          <mxGeometry height="65" width="920" x="414" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;fontStyle=1;fontSize=15;" value="Inicio" vertex="1">
+          <mxGeometry height="55" width="200" x="700" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;fontStyle=1;" value="Abrir sistema Tecnimar&lt;br&gt;Ingresar usuario y contraseña" vertex="1">
+          <mxGeometry height="75" width="300" x="650" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-4" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=15;" value="¿Credenciales correctas&lt;br&gt;y rol Recepcionista?" vertex="1">
+          <mxGeometry height="85" width="300" x="650" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;" value="Mostrar error / acceso denegado&lt;br&gt;Volver a iniciar sesión" vertex="1">
+          <mxGeometry height="70" width="260" x="1030" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="Menú de Recepcionista" vertex="1">
+          <mxGeometry height="65" width="300" x="650" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=14;align=center;verticalAlign=middle;spacing=10;" value="1. Gestión de clientes&lt;br&gt;&lt;br&gt;Registrar cliente&lt;br&gt;Modificar datos&lt;br&gt;Consultar cliente" vertex="1">
+          <mxGeometry height="150" width="420" x="90" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-8" edge="1" parent="1" source="w6ljGVyg3B6JJPQJKQkS-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#5B6573;fontSize=12;" target="w6ljGVyg3B6JJPQJKQkS-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=14;align=center;verticalAlign=middle;spacing=10;" value="2. Recepción de equipo&lt;br&gt;&lt;br&gt;Registrar falla reportada&lt;br&gt;Estado físico del equipo&lt;br&gt;Accesorios recibidos" vertex="1">
+          <mxGeometry height="150" width="420" x="570" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-10" edge="1" parent="1" source="w6ljGVyg3B6JJPQJKQkS-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#5B6573;fontSize=12;" target="w6ljGVyg3B6JJPQJKQkS-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=14;align=center;verticalAlign=middle;spacing=10;" value="3. Generar orden de servicio&lt;br&gt;&lt;br&gt;Crear orden de servicio&lt;br&gt;Vincular cliente y equipo&lt;br&gt;Emitir comprobante de recepción" vertex="1">
+          <mxGeometry height="150" width="420" x="1050" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-12" edge="1" parent="1" source="w6ljGVyg3B6JJPQJKQkS-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#5B6573;fontSize=12;" target="w6ljGVyg3B6JJPQJKQkS-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=14;align=center;verticalAlign=middle;spacing=10;" value="4. Registrar pago y entrega&lt;br&gt;&lt;br&gt;Registrar pago&lt;br&gt;Verificar estado de reparación&lt;br&gt;Registrar entrega del equipo" vertex="1">
+          <mxGeometry height="150" width="420" x="330" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-14" edge="1" parent="1" source="w6ljGVyg3B6JJPQJKQkS-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#5B6573;fontSize=12;" target="w6ljGVyg3B6JJPQJKQkS-13" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="550" />
+              <mxPoint x="540" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=14;align=center;verticalAlign=middle;spacing=10;" value="5. Buscar reparaciones&lt;br&gt;&lt;br&gt;Buscar por cliente&lt;br&gt;Buscar por fecha&lt;br&gt;Buscar por número de orden" vertex="1">
+          <mxGeometry height="150" width="420" x="810" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-16" edge="1" parent="1" source="w6ljGVyg3B6JJPQJKQkS-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#5B6573;fontSize=12;" target="w6ljGVyg3B6JJPQJKQkS-15" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="550" />
+              <mxPoint x="1020" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-17" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" value="¿Desea realizar otra acción?" vertex="1">
+          <mxGeometry height="65" width="300" x="650" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;" value="Cerrar sesión / Fin" vertex="1">
+          <mxGeometry height="55" width="220" x="1120" y="1015" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-19" edge="1" parent="1" source="w6ljGVyg3B6JJPQJKQkS-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#5B6573;fontSize=12;" target="w6ljGVyg3B6JJPQJKQkS-17" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="1140" />
+              <mxPoint x="800" y="1140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-20" edge="1" parent="1" source="w6ljGVyg3B6JJPQJKQkS-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#5B6573;fontSize=12;" target="w6ljGVyg3B6JJPQJKQkS-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-21" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#5B6573;fontSize=12;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="w6ljGVyg3B6JJPQJKQkS-28" value="">
+          <mxGeometry relative="1" x="0.198" as="geometry">
+            <Array as="points">
+              <mxPoint x="1410" y="770" />
+              <mxPoint x="1400" y="770" />
+              <mxPoint x="1400" y="1105" />
+              <mxPoint x="800" y="1105" />
+            </Array>
+            <mxPoint x="1410" y="750" as="sourcePoint" />
+            <mxPoint x="880" y="1105" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-22" edge="1" parent="1" source="w6ljGVyg3B6JJPQJKQkS-13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#5B6573;fontSize=12;" target="w6ljGVyg3B6JJPQJKQkS-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-23" edge="1" parent="1" source="w6ljGVyg3B6JJPQJKQkS-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#5B6573;fontSize=12;" target="w6ljGVyg3B6JJPQJKQkS-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-24" edge="1" parent="1" source="w6ljGVyg3B6JJPQJKQkS-17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#5B6573;fontSize=12;" target="w6ljGVyg3B6JJPQJKQkS-6" value="Sí">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="1042.4999999999998" />
+              <mxPoint x="1030" y="477.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-25" edge="1" parent="1" source="w6ljGVyg3B6JJPQJKQkS-17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#5B6573;fontSize=12;" target="w6ljGVyg3B6JJPQJKQkS-18" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-26" edge="1" parent="1" source="w6ljGVyg3B6JJPQJKQkS-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#5B6573;fontSize=12;" target="w6ljGVyg3B6JJPQJKQkS-5" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-27" edge="1" parent="1" source="w6ljGVyg3B6JJPQJKQkS-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#5B6573;fontSize=12;" target="w6ljGVyg3B6JJPQJKQkS-6" value="Sí">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="w6ljGVyg3B6JJPQJKQkS-28" parent="1" style="text;html=1;align=center;fontSize=12;fontColor=#666666;" value="Flujo basado en el Diagrama 0 de Tecnimar. Cada módulo representa una función del rol." vertex="1">
+          <mxGeometry height="35" width="1000" x="300" y="1080" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
