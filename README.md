@@ -36,9 +36,11 @@ Repositorio central de documentación técnica, modelado de procesos, diseño de
 | [taller_tecnimar.sql](base%20de%20datos/taller_tecnimar.sql) | Script SQL de la base de datos relacional |
 
 ### 🎥 Pitch
-| Archivo | Descripción |
-|---|---|
-| [pitch_personal.mp4](pitch/pitch_personal.mp4) | Video pitch personal (perfil profesional ADSO) |
+Video pitch personal (perfil profesional ADSO). Haz clic en la imagen para verlo en YouTube:
+
+[![Ver el pitch en YouTube](https://img.youtube.com/vi/sxTrgt4SDrs/hqdefault.jpg)](https://youtube.com/shorts/sxTrgt4SDrs)
+
+▶️ **[Ver el pitch en YouTube](https://youtube.com/shorts/sxTrgt4SDrs)** · 📁 [Descargar pitch_personal.mp4](pitch/pitch_personal.mp4)
 
 ---
 
